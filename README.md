@@ -1,4 +1,4 @@
-# ia-os — Agent Operating System para Product Owners
+# Sistema operativo con agentes para Product Owners
 
 Un sistema de plantillas para montar tu propio **sistema operativo con agentes de IA** que te ayuden en el día a día como Product Owner o Product Manager.
 
