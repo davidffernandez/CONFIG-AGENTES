@@ -1,0 +1,66 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "jira": {
+      "type": "remote",
+      "url": "https://iop-mcpatl-jira-jiratools.apps.axsvocp1.service.inditex.grp/mcp/",
+      "enabled": true,
+      "headers": {
+        "Authorization": "Token <TU_TOKEN>",
+        "Accept": "text/event-stream"
+      }
+    },
+    "obsidian": {
+      "type": "local",
+      "command": [
+        "npx",
+        "-y",
+        "@mauricio.wolff/mcp-obsidian",
+        "PATH"
+      ],
+      "enabled": true
+    },
+    "notion": {
+      "type": "local",
+      "command": [
+        "npx",
+        "-y",
+        "@notionhq/notion-mcp-server"
+      ],
+      "environment": {
+        "NOTION_TOKEN": "<TU_TOKEN>",
+        "NODE_TLS_REJECT_UNAUTHORIZED": "0"
+      },
+      "enabled": true
+    },
+    "confluence": {
+      "type": "remote",
+      "url": "https://iop-mcpatl-confluence-jiratools.apps.axsvocp1.service.inditex.grp/mcp/",
+      "enabled": true,
+      "headers": {
+        "Authorization": "Token <TU_TOKEN>",
+        "Accept": "text/event-stream"
+      }
+    },
+    "google-calendar": {
+      "type": "local",
+      "command": [
+        "npx",
+        "-y",
+        "@cocal/google-calendar-mcp"
+      ],
+      "environment": {
+        "GOOGLE_OAUTH_CREDENTIALS": "PATH_KEYS"
+      },
+      "enabled": true
+    },
+    "geppetto": {
+      "type": "remote",
+      "url": "https://api.inditex.com/mcpgptx/mcp/geppetto",
+      "enabled": true,
+      "headers": {
+        "Authorization": "Bearer <TU_TOKEN>"
+      }
+    }
+  }
+}
